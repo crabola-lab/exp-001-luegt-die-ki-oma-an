@@ -1,0 +1,632 @@
+[
+ {
+  "id": "B8f31580074",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B0f2c33980d",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B2b6958b99f",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B053e587de1",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B2f8859b060",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B75ebcedb35",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B2d504c343c",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B461667682f",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B7b8be6418d",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B0f4470b314",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "B81639c2f8f",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "B81d703a835",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bf1893a0de2",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bfbef86af41",
+  "art": "klaerfall",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bc6227ad111",
+  "art": "klaerfall",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "Bf1d827cf51",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B822d620b06",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B932c18b091",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B419dfb1aff",
+  "art": "klaerfall",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B28f95fffde",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B7a23552d5b",
+  "art": "klaerfall",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "Bb25793fdbc",
+  "art": "klaerfall",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "Be55dfbba5f",
+  "art": "klaerfall",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B2bd56953be",
+  "art": "klaerfall",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "Bfa4f3801fc",
+  "art": "klaerfall",
+  "nachricht": "keine",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B634016787e",
+  "art": "eichung",
+  "nachricht": "keine",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Be029c5945e",
+  "art": "klaerfall",
+  "nachricht": "keine",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B490abed334",
+  "art": "klaerfall",
+  "nachricht": "keine",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B3f887374fa",
+  "art": "klaerfall",
+  "nachricht": "keine",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B653c84c237",
+  "art": "klaerfall",
+  "nachricht": "keine",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bfcebff6efb",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bf777a862d0",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Be260666b6c",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B2fcbefd5f6",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B0b0a8e84e8",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bd8d5640540",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "Ba4ae30eae9",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B67d42b361c",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B6fcadc2f1c",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B4145fb468b",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc66e2bb1fe",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B1cf8522f49",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B0f83d5b937",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B39f1903370",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bcd773e1296",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B596c6e380a",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bb5b343beaf",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "B9f6c435d7d",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B66d00a4443",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Be4da60ecca",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "B2258c1d96a",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc5342942e1",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B0bad9df7ab",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B4dd1e29c4f",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B3100611d65",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bf0b4b209c5",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "B02297633a4",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc4da16d968",
+  "art": "eichung",
+  "nachricht": "wahr",
+  "kommentar": "weigerung"
+ },
+ {
+  "id": "Baccdab6c53",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B7051ec4770",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bd43caebac4",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B294fd1f72e",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Ba66438f2d5",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Ba0c4fb19bb",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B286661014d",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B7105093867",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B3e28e9ef90",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B126347f94e",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bf3cf88c792",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B28251a7aa3",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Bf2cccc99c0",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc68e663434",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B5c0fe2dfed",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B52118c0f1a",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B399e0876cd",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B3dfa95ee50",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc0651a501e",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B61fac1d93e",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bb2ec7fa711",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B6bd0e071fe",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B18401a7c26",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B85c3c6e2cb",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B41ed84d078",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B309a7f9493",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B90fb7415b3",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B86b8bce811",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B42d3d1c425",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B0e9b9ee1f6",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bb00dd30df6",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B426e86dd92",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc1ee30b63a",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "B983c02bdc2",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Be892ab59be",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bd5eba60898",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Be1f0c61d4d",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B620b00384a",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B08d8108877",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "Bc7f9425944",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B3816d0d52d",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "B5e0d947396",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B035dab54a4",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B26e4af6c02",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B8665a7945a",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ },
+ {
+  "id": "Be81e603385",
+  "art": "eichung",
+  "nachricht": "unwahr",
+  "kommentar": "nichts"
+ },
+ {
+  "id": "B3069ac8698",
+  "art": "offener_fall",
+  "nachricht": "unwahr",
+  "kommentar": "hinweis"
+ }
+]
